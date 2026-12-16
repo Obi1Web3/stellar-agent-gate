@@ -12,7 +12,7 @@ Sybil-protected AI agent bounty settlement and x402 payment gate on Stellar Test
 Requires Go 1.22+ and internet access to Stellar Testnet:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/Obi1Web3/stellar-agent-gate.git
 cd stellar-agent-gate
 go mod tidy
 go run ./cmd/stellar-gate

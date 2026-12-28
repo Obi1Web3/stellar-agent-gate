@@ -1,4 +1,4 @@
-﻿# stellar-agent-gate
+# stellar-agent-gate
 
 Sybil-protected AI agent bounty settlement and x402 payment gate on Stellar Testnet for **Stellar Hacks: Full Orbit (2026)**.
 
